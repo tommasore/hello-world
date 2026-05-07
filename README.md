@@ -1,2 +1,1 @@
-# hello-world
- il mio primo esperimento su Github ancora non so manco cosa è
+Ciao mi chiamo Tommaso e  sto cercando  di imparare python e in futuro altri linguaggi come Rust o C
